@@ -3,8 +3,6 @@ title: TSLAMP
 permalink: /
 ---
 
-# TSLAMP
-
 Free, offline study apps for students. No account, your study data stays on your phone.
 
 - [Jee4Me Physics](/apps/jee4me-physics/)

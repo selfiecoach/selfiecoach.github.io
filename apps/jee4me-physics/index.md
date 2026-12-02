@@ -3,8 +3,6 @@ title: "Jee4Me Physics"
 permalink: /apps/jee4me-physics/
 ---
 
-# Jee4Me Physics
-
 Free offline practice for JEE Main Physics: guided problems with hints, chapter tests, full papers, formula sheets and an optional offline tutor.
 
 - **Privacy policy:** [selfiecoach.github.io/privacy/](/privacy/)

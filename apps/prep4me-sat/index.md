@@ -3,8 +3,6 @@ title: "Prep4Me: SAT® Exam Practice"
 permalink: /apps/prep4me-sat/
 ---
 
-# Prep4Me: SAT® Exam Practice
-
 Free offline practice for the digital SAT® exam: Reading and Writing and Math questions with explanations and full-length practice.
 
 - **Privacy policy:** [selfiecoach.github.io/privacy/](/privacy/)

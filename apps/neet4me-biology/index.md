@@ -3,8 +3,6 @@ title: "Neet4Me Biology"
 permalink: /apps/neet4me-biology/
 ---
 
-# Neet4Me Biology
-
 Free offline NEET Biology practice: NEET-style questions, key-fact sheets, chapter tests and full papers.
 
 - **Privacy policy:** [selfiecoach.github.io/privacy/](/privacy/)

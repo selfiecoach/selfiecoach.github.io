@@ -3,8 +3,6 @@ title: "UPSC4Me CSAT"
 permalink: /apps/upsc4me-csat/
 ---
 
-# UPSC4Me CSAT
-
 Free offline practice for the Civil Services Prelims CSAT paper: comprehension, reasoning and numeracy with full solutions.
 
 - **Privacy policy:** [selfiecoach.github.io/privacy/](/privacy/)

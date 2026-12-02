@@ -3,8 +3,6 @@ title: "UPSC4Me GS"
 permalink: /apps/upsc4me-gs/
 ---
 
-# UPSC4Me GS
-
 Free offline practice for the Civil Services Prelims General Studies paper: statement-style questions, key facts and practice papers.
 
 - **Privacy policy:** [selfiecoach.github.io/privacy/](/privacy/)

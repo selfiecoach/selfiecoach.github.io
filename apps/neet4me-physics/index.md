@@ -3,8 +3,6 @@ title: "Neet4Me Physics"
 permalink: /apps/neet4me-physics/
 ---
 
-# Neet4Me Physics
-
 Free offline NEET Physics practice: NEET-style questions, chapter tests, papers and formula sheets.
 
 - **Privacy policy:** [selfiecoach.github.io/privacy/](/privacy/)

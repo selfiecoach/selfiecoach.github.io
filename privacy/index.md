@@ -3,8 +3,6 @@ title: Privacy policy
 permalink: /privacy/
 ---
 
-# Privacy policy
-
 **Effective date:** 2 December 2026
 **Publisher:** TSLAMP
 **Contact:** [selfiecoach@gmail.com](mailto:selfiecoach@gmail.com)

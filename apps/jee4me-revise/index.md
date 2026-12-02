@@ -3,8 +3,6 @@ title: "Jee4Me Revise"
 permalink: /apps/jee4me-revise/
 ---
 
-# Jee4Me Revise
-
 Final-weeks revision for JEE Main: a daily plan, key formulas, quick tests and papers across Physics, Chemistry and Maths.
 
 - **Privacy policy:** [selfiecoach.github.io/privacy/](/privacy/)

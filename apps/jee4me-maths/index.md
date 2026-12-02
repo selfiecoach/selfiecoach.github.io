@@ -3,8 +3,6 @@ title: "Jee4Me Maths"
 permalink: /apps/jee4me-maths/
 ---
 
-# Jee4Me Maths
-
 Free offline practice for JEE Main Mathematics: guided problems with hints, chapter tests, full papers, formula sheets and an optional offline tutor.
 
 - **Privacy policy:** [selfiecoach.github.io/privacy/](/privacy/)

@@ -3,8 +3,6 @@ title: "Jee4Me Chemistry"
 permalink: /apps/jee4me-chemistry/
 ---
 
-# Jee4Me Chemistry
-
 Free offline practice for JEE Main Chemistry: guided problems with hints, chapter tests, full papers, formula sheets and an optional offline tutor.
 
 - **Privacy policy:** [selfiecoach.github.io/privacy/](/privacy/)
