@@ -34,7 +34,7 @@ In Settings you can export a backup file and import it later. You create the fil
 
 ## 5. The offline tutor (optional)
 
-- You can choose to download an AI tutor model of about 2.6 GB. When it is delivered through Google Play, Google's terms and privacy policy apply to that download.
+- You can choose to download an AI tutor model of about 2.6 GB. It is downloaded from Hugging Face over HTTPS, only when you choose to install it. The download shares only your IP address and standard request data with that host. The model is Google's Gemma, provided under the [Gemma Terms of Use](https://ai.google.dev/gemma/terms).
 - The tutor runs on your phone. Your questions, any photos you add and the tutor's replies are processed on the device and are not sent to us or anyone else by the tutor.
 - Photos are taken with the system camera or chosen with the system photo picker; the apps do not ask for camera or storage permission.
 - The tutor can be wrong. Its replies are labelled as generated explanations.
@@ -56,7 +56,8 @@ Many users are school students. The apps are not designed for children under 13 
 
 - **With us (TSLAMP):** nothing from your study data.
 - **With Google (AdMob):** the ad-related information in section 6.
-- **With Google Play:** whatever Play collects when you install or update an app, and the tutor download if you choose it.
+- **With Google Play:** whatever Play collects when you install or update an app, and nothing else about the tutor (its download comes from Hugging Face, see section 5).
+- **With Hugging Face:** your IP address and standard request data, only if you choose to download the tutor model.
 - **When you share:** the share sheet sends only the text or file you pick to the app you choose. We do not see it, and that app's privacy policy applies.
 - We do not sell your personal information.
 
